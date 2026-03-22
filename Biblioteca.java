@@ -21,4 +21,8 @@ public class Biblioteca {
             System.out.println("Prestado: " + libros[indice].titulo);
         }
     }
+
+    public void devolverLibro(String titulo) {
+        System.out.println("Devuelto: " + titulo);
+    }
 }
